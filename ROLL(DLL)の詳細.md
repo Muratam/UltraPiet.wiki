@@ -8,6 +8,13 @@
 
 ## re
 
+| Pietでの型 | Cでの型 | Cでの別名 | C#での型 |
+|:- | - | - | - |
+| Number | int,long | INT,LONG,BOOL | int |
+
+
+## re
+
 |c   | char  | CHAR   |
 |s   | short | SHORT  |
 |u   | unsigned int   | UINT,DWORD,ULONG  |
