@@ -2,7 +2,7 @@
 
 
 |識別| Cでの型 | Cでの別名 |
-|--|--|--|
+|:-|:-|:-|
 |i   | int   | INT,LONG,BOOL,HANDLE | 
 |c   | char  | CHAR   |
 |s   | short | SHORT  |
