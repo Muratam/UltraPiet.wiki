@@ -4,6 +4,10 @@
 |識別| Cでの型 | Cでの別名 |
 |:- | - | - |
 |i   | int   | INT,LONG,BOOL,HANDLE | 
+
+
+## re
+
 |c   | char  | CHAR   |
 |s   | short | SHORT  |
 |u   | unsigned int   | UINT,DWORD,ULONG  |
