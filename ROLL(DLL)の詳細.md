@@ -1,13 +1,9 @@
 - 例 Roll "user32" "MessageBoxA" "iCCui" [[0,"Hello","title",0]]
 
 
-|識別| Cでの型 | Cでの別名 |
+|識別| Cでの型 | Cでの別名と備考 |
 |---|---|---|
 |i   | int   | INT,LONG,BOOL,HANDLE | 
-
-
-## re
-
 |c   | char  | CHAR   |
 |s   | short | SHORT  |
 |u   | unsigned int   | UINT,DWORD,ULONG  |
